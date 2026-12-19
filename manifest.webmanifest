@@ -1,0 +1,17 @@
+{
+  "name": "Dart Gecesi",
+  "short_name": "Dart Gecesi",
+  "description": "Arkadaş grubu için dart skor uygulaması: toplamlar gizli, sonuç seremoniyle açılır.",
+  "lang": "tr",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a2420",
+  "theme_color": "#1a2420",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

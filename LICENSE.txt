@@ -1,0 +1,28 @@
+Dart Gecesi
+© 2026 Fatih Eren Çetin. Tüm hakları saklıdır. / All rights reserved.
+
+TÜRKÇE
+
+Bu uygulama ve içeriği (kaynak kodu, derlenmiş dosyaları, metinleri, kart adları ve açıklamaları, sözleri,
+çizimleri, görsel tasarımı ve adı) Fatih Eren Çetin'e aittir.
+
+Sahibinin önceden verilmiş yazılı izni olmadan:
+- uygulamanın tamamı ya da bir bölümü kopyalanamaz, çoğaltılamaz, dağıtılamaz, yeniden yayınlanamaz;
+- başka bir uygulamaya aktarılamaz ya da benzerini üretmek için kaynak olarak kullanılamaz;
+- yapay zekâ modellerinin eğitiminde ya da metin ve veri madenciliğinde kullanılamaz.
+
+Uygulamayı kendi oyunların için, yayınlandığı adresten kullanmak serbesttir.
+
+ENGLISH
+
+This application and its content (source code, built files, texts, card names and descriptions, slogans,
+drawings, visual design and name) belong to Fatih Eren Çetin.
+
+Without the owner's prior written permission:
+- no part of the application may be copied, reproduced, distributed or republished;
+- it may not be ported to another application or used as a source to build a similar one;
+- it may not be used to train AI models or for text and data mining.
+
+You are free to use the application for your own games at the address where it is published.
+
+Üçüncü taraf bileşenler kendi lisanslarıyla dağıtılır. / Third-party components are distributed under their own licenses.
